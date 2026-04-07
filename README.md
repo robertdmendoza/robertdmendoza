@@ -7,6 +7,6 @@
 
 ---
 
-👀 I’m interested in Python, HTML, CSS, JavaScript, Go, Perl, Processing, Forth, Pascal, and 6502 Assembly.  
+👀 I’m interested in Python, HTML, CSS, SCSS, JavaScript, Go, Perl, Rust, Forth, Pascal, and 6502 Assembly.  
   
-🌱 I’m always interested in learning more.
+🌱 I’m always striving to learn more.
